@@ -1,0 +1,155 @@
+{
+  "lastUpdated": "2026-03-12T02:45:09.813Z",
+  "commit": "9c3213926fedd56cc53302780406958977e101f9",
+  "branch": "main",
+  "type": "e2e",
+  "worlds": {
+    "mongodb": {
+      "status": "partial",
+      "total": 63,
+      "passed": 55,
+      "failed": 3,
+      "skipped": 5,
+      "frameworks": {},
+      "progress": 87
+    },
+    "redis": {
+      "status": "partial",
+      "total": 63,
+      "passed": 56,
+      "failed": 2,
+      "skipped": 5,
+      "frameworks": {},
+      "progress": 89
+    },
+    "turso": {
+      "status": "partial",
+      "total": 63,
+      "passed": 7,
+      "failed": 51,
+      "skipped": 5,
+      "frameworks": {},
+      "progress": 11
+    },
+    "local": {
+      "status": "passing",
+      "total": 1508,
+      "passed": 1328,
+      "failed": 0,
+      "skipped": 180,
+      "frameworks": {
+        "astro": {
+          "total": 116,
+          "passed": 98,
+          "failed": 0
+        },
+        "express": {
+          "total": 116,
+          "passed": 98,
+          "failed": 0
+        },
+        "hono": {
+          "total": 116,
+          "passed": 98,
+          "failed": 0
+        },
+        "nextjs-turbopack": {
+          "total": 290,
+          "passed": 275,
+          "failed": 0
+        },
+        "nextjs-webpack": {
+          "total": 232,
+          "passed": 220,
+          "failed": 0
+        },
+        "nitro": {
+          "total": 116,
+          "passed": 98,
+          "failed": 0
+        },
+        "nuxt": {
+          "total": 116,
+          "passed": 98,
+          "failed": 0
+        },
+        "sveltekit": {
+          "total": 116,
+          "passed": 98,
+          "failed": 0
+        },
+        "vite": {
+          "total": 116,
+          "passed": 98,
+          "failed": 0
+        },
+        "fastify": {
+          "total": 58,
+          "passed": 49,
+          "failed": 0
+        }
+      },
+      "progress": 88
+    },
+    "postgres": {
+      "status": "passing",
+      "total": 754,
+      "passed": 661,
+      "failed": 0,
+      "skipped": 93,
+      "frameworks": {
+        "astro": {
+          "total": 58,
+          "passed": 49,
+          "failed": 0
+        },
+        "express": {
+          "total": 58,
+          "passed": 49,
+          "failed": 0
+        },
+        "fastify": {
+          "total": 58,
+          "passed": 49,
+          "failed": 0
+        },
+        "hono": {
+          "total": 58,
+          "passed": 49,
+          "failed": 0
+        },
+        "nextjs-turbopack": {
+          "total": 116,
+          "passed": 110,
+          "failed": 0
+        },
+        "nextjs-webpack": {
+          "total": 116,
+          "passed": 110,
+          "failed": 0
+        },
+        "nitro": {
+          "total": 58,
+          "passed": 49,
+          "failed": 0
+        },
+        "nuxt": {
+          "total": 58,
+          "passed": 49,
+          "failed": 0
+        },
+        "sveltekit": {
+          "total": 58,
+          "passed": 49,
+          "failed": 0
+        },
+        "vite": {
+          "total": 58,
+          "passed": 49,
+          "failed": 0
+        }
+      },
+      "progress": 88
+    }
+  }
+}
